@@ -1,0 +1,22 @@
+* LED current check: 5 V supply, 330 ohm resistor, red LED
+* K-Electronics, project 04
+*
+* Open in LTspice: File > Open, set the file type to "Netlists (*.cir, *.net, ...)", pick this file,
+* then press Run. Click on node "a" to plot the LED voltage, or on R1 to plot its current.
+*
+* Node names:  vin = supply (+5 V)   a = between resistor and LED   0 = ground
+
+V1 vin 0 DC 5
+R1 vin a 330
+D1 a 0 REDLED
+
+* Simple red LED model, tuned to drop about 2.0 V at 10 mA.
+* IS = saturation current, N = ideality factor, RS = series resistance.
+.model REDLED D(IS=1e-20 N=1.8 RS=5)
+
+* Sweep the supply from 0 V to 5 V in 10 mV steps.
+* Watch how the LED stays almost off until about 1.7 V, then the current rises
+* in a straight line, set by the resistor.
+.dc V1 0 5 0.01
+
+.end

@@ -29,6 +29,7 @@ A laptop-only electronics studio. No hardware, no kits: every project runs in fr
 | `content/` | Video scripts (`content/scripts/`), and later thumbnails and notes on which videos did well. Don't commit the big video files themselves. | Videos are large. Git is made for text, so only scripts and notes live here. |
 | `portfolio/` | `index.html`, a one-page website listing your projects. | You can host this free on GitHub Pages later. Clients look here first. |
 | `CHECKLIST-4-WEEKS.md` | Your plan for the break, with tick boxes. | Open it every morning. |
+| `LICENCE-RESEARCH.md` | A template for finding out which UAE licence you need before you sell anything. | Kept separate so the legal decision has its own record. |
 
 ### Naming projects
 

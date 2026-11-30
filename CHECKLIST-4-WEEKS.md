@@ -20,12 +20,13 @@ Tick boxes by changing `[ ]` to `[x]`. Commit to git at the end of each day. Tha
 - [ ] Change one thing in the code yourself (alarm temperature, screen text, blink speed) and check it works
 - [ ] Save it on Wokwi and paste the project link into its README
 - [ ] Tidy the wires, take a screenshot, save it in `projects/01-esp32-temp-monitor/screenshots/`
-- [ ] **Build Project 03** yourself. Some ideas:
+- [ ] Run **Project 03: Reaction Game** (`projects/03-esp32-reaction-game/README.md`), save it on Wokwi, screenshot it
+- [ ] Run **Project 04: LED Resistor Toolkit**: `python led_calc.py --supply 5 --color red` and `python -m unittest -v` (`projects/04-led-resistor-toolkit/README.md`)
+- [ ] **Build Project 05 completely by yourself**, without copying. This is the one that proves you can do it. Ideas:
   - traffic light with a pedestrian button
-  - reaction-time game (LED + button + OLED score)
   - servo motor controlled by a potentiometer
   - distance meter with an HC-SR04 ultrasonic sensor
-- [ ] Give it its own folder (`projects/03-name/`) with a README, the code and `diagram.json`
+- [ ] Give it its own folder (`projects/05-name/`) with a README, the code and `diagram.json`
 
 ### KiCad
 - [ ] Install KiCad (kicad.org)
@@ -44,11 +45,10 @@ Tick boxes by changing `[ ]` to `[x]`. Commit to git at the end of each day. Tha
 
 ### Make the videos
 - [ ] Record video 1: Temperature Monitor (script: `content/scripts/01-esp32-temp-monitor-60s.md`)
-- [ ] Write a script for video 2 (copy the first script's layout)
-- [ ] Record video 2
-- [ ] Record video 3
-- [ ] Optional video 4: "My first PCB in KiCad, day 1" (progress videos are easy and popular)
-- [ ] Optional video 5: a quick Falstad or LTspice explainer (e.g. "why your LED needs a resistor")
+- [ ] Record video 2: Reaction Game (script: `content/scripts/02-esp32-reaction-game-45s.md`)
+- [ ] Record video 3: Why LEDs need resistors (script: `content/scripts/03-why-leds-need-resistors-60s.md`)
+- [ ] Optional video 4: "My first PCB in KiCad, day 1" (outline: `content/scripts/04-first-pcb-progress-outline.md`)
+- [ ] Optional video 5: Project 05, your own build (write the script yourself, copying the layout of the others)
 
 ### Post them
 - [ ] Choose 1–2 platforms (YouTube Shorts, Instagram Reels, TikTok, LinkedIn). Better to post consistently on one than rarely on four.
@@ -71,7 +71,7 @@ Tick boxes by changing `[ ]` to `[x]`. Commit to git at the end of each day. Tha
 **Goal by Sunday:** one finished guide (not for sale yet) and one finished KiCad board with 0 DRC errors.
 
 ### Guide
-- [ ] Copy `guides/GUIDE-TEMPLATE.md` to `guides/NN-winning-project/GUIDE.md`
+- [ ] If the winner is Project 01, finish the draft in `guides/01-esp32-temp-monitor/GUIDE.md` (to-do list at the top). Otherwise copy `guides/GUIDE-TEMPLATE.md` to `guides/NN-winning-project/GUIDE.md`
 - [ ] Fill in every section. Write the troubleshooting section from real problems you hit and questions from comments.
 - [ ] Take fresh screenshots for the guide
 - [ ] Put the project files in `guides/NN-winning-project/files/`
@@ -108,7 +108,7 @@ Tick boxes by changing `[ ]` to `[x]`. Commit to git at the end of each day. Tha
 - [ ] Put the portfolio link in your video profile bios and on LinkedIn
 
 ### Licence decision
-Find out what you'd need to charge clients legally. Write the answers in a new file, `LICENCE-RESEARCH.md`.
+Find out what you'd need to charge clients legally. Fill in the template in `LICENCE-RESEARCH.md`.
 
 - [ ] List the UAE freelance permit and licence options that fit a student (emirate-level freelance permits and free-zone licences; some have student or youth packages)
 - [ ] For each, write down: total cost per year, what activities it covers (does it include **both** selling digital products **and** engineering or IT services?), and how long it takes to get
