@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<!--
+  Ebaid Electronics: one-page portfolio
+
+  HOW TO EDIT
+  - Replace YOUR-GITHUB-USERNAME everywhere (Ctrl+H in VS Code or Notepad).
+  - To add a project, copy one <article class="project"> ... </article> block and change the text.
+  - Open this file in any browser to preview it. No server or install needed.
+
+  HOW TO PUT IT ONLINE (free, Week 4)
+  - Push this repo to GitHub, then in the repo: Settings -> Pages -> deploy from branch "main", folder "/ (root)".
+  - Your page will be at https://YOUR-GITHUB-USERNAME.github.io/ebaid-electronics/portfolio/
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ebaid Electronics</title>
+  <meta name="description" content="Circuit simulation, PCB design and embedded projects by an electrical engineering student.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1a;
+      --muted: #5f6368;
+      --line: #e3e3e3;
+      --accent: #0b6e4f;
+      --tag-bg: #eef5f2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #131416;
+        --text: #e8e8e8;
+        --muted: #a0a4a8;
+        --line: #2c2e31;
+        --accent: #4cc39a;
+        --tag-bg: #1d2a25;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 16px 64px;
+    }
+    header h1 { margin: 0; font-size: 2rem; }
+    header p { margin: 4px 0 0; color: var(--muted); }
+    nav { margin-top: 16px; display: flex; gap: 20px; flex-wrap: wrap; }
+    a { color: var(--accent); }
+    h2 {
+      margin-top: 48px;
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 8px;
+    }
+    .project { padding: 20px 0; border-bottom: 1px solid var(--line); }
+    .project:last-child { border-bottom: none; }
+    .project h3 { margin: 0 0 4px; font-size: 1.15rem; }
+    .project p { margin: 6px 0; }
+    .status { font-size: 0.85rem; color: var(--muted); }
+    .tags { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; padding: 0; list-style: none; }
+    .tags li {
+      background: var(--tag-bg);
+      color: var(--accent);
+      font-size: 0.8rem;
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+    .links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.95rem; }
+    ul.skills { padding-left: 20px; }
+    footer { margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ebaid Electronics</h1>
+      <p>Electrical engineering student at RIT Dubai. I build circuits, PCBs and embedded projects, all in free simulators.</p>
+      <nav>
+        <a href="https://github.com/YOUR-GITHUB-USERNAME">GitHub</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+      </nav>
+    </header>
+
+    <h2 id="projects">Projects</h2>
+
+    <article class="project">
+      <h3>01 · ESP32 Temperature Monitor</h3>
+      <p class="status">Complete · Wokwi simulation</p>
+      <p>An ESP32 reads a DHT22 temperature and humidity sensor, shows the readings on an OLED display, and flashes an alarm LED above 30&nbsp;°C. Non-blocking timing with <code>millis()</code> and alarm hysteresis so it doesn't flicker.</p>
+      <ul class="tags">
+        <li>ESP32</li><li>Arduino C++</li><li>I2C</li><li>Wokwi</li>
+      </ul>
+      <div class="links">
+        <a href="https://github.com/YOUR-GITHUB-USERNAME/ebaid-electronics/tree/main/projects/01-esp32-temp-monitor">Code</a>
+        <!-- After saving on Wokwi, replace the link below with your project link and remove the comment markers. -->
+        <!-- <a href="https://wokwi.com/projects/YOUR-PROJECT-ID">Run it in your browser</a> -->
+      </div>
+    </article>
+
+    <article class="project">
+      <h3>02 · USB-C Powered LED Board</h3>
+      <p class="status">In progress · KiCad</p>
+      <p>My first two-layer PCB: USB-C power input with CC pull-downs, resettable fuse, power switch and LED array. Designed from schematic to Gerber files in KiCad.</p>
+      <ul class="tags">
+        <li>KiCad</li><li>PCB layout</li><li>USB-C power</li>
+      </ul>
+      <div class="links">
+        <a href="https://github.com/YOUR-GITHUB-USERNAME/ebaid-electronics/tree/main/projects/02-kicad-usb-led-board">Design files</a>
+      </div>
+    </article>
+
+    <!-- Copy a block like the one below for each new project.
+    <article class="project">
+      <h3>03 · Project name</h3>
+      <p class="status">Complete · Tool used</p>
+      <p>One or two sentences: what it does and what was interesting about it.</p>
+      <ul class="tags">
+        <li>Tag</li><li>Tag</li>
+      </ul>
+      <div class="links">
+        <a href="https://github.com/YOUR-GITHUB-USERNAME/ebaid-electronics/tree/main/projects/03-name">Code</a>
+      </div>
+    </article>
+    -->
+
+    <h2 id="skills">Skills</h2>
+    <ul class="skills">
+      <li><strong>Embedded:</strong> Arduino C++, ESP32, sensors, I2C displays (Wokwi)</li>
+      <li><strong>PCB design:</strong> schematic capture, layout, design rule checks, Gerber export (KiCad)</li>
+      <li><strong>Circuit simulation:</strong> LTspice, Falstad</li>
+      <li><strong>Scripting:</strong> Python automation</li>
+    </ul>
+
+    <footer>
+      <p>Built with plain HTML · Updated <!-- month year -->2026</p>
+    </footer>
+  </main>
+</body>
+</html>

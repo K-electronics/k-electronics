@@ -1,0 +1,6 @@
+# Wokwi Library List
+# Wokwi reads this file and installs these Arduino libraries before compiling.
+DHT sensor library
+Adafruit Unified Sensor
+Adafruit GFX Library
+Adafruit SSD1306

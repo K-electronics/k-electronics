@@ -1,0 +1,26 @@
+# Video files are too big for git. Keep them on your laptop or in cloud storage.
+*.mp4
+*.mov
+*.mkv
+
+# KiCad backups and temporary files
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
+*.bak
+
+# LTspice output files (regenerated every time you run a simulation)
+*.raw
+*.log
+*.net
+*.op.raw
+
+# Python
+__pycache__/
+.venv/
+
+# Operating system junk
+Thumbs.db
+.DS_Store
+desktop.ini
