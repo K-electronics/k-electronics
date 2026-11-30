@@ -1,6 +1,6 @@
 /*
   ESP32 Temperature Monitor
-  Ebaid Electronics, project 01
+  K-Electronics, project 01
 
   What it does:
     - Reads temperature and humidity from a DHT22 sensor every 2 seconds

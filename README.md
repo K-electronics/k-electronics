@@ -1,4 +1,4 @@
-# Ebaid Electronics
+# K-Electronics
 
 A laptop-only electronics studio. No hardware, no kits: every project runs in free software.
 

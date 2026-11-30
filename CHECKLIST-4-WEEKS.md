@@ -94,7 +94,7 @@ Tick boxes by changing `[ ]` to `[x]`. Commit to git at the end of each day. Tha
 **Goal by Sunday:** everything public on GitHub, portfolio live, a clear decision on the licence.
 
 ### GitHub
-- [ ] Create an empty repo on GitHub called `ebaid-electronics` (don't tick "add a README", since you already have one)
+- [ ] Create an empty repo on GitHub called `k-electronics` (don't tick "add a README", since you already have one)
 - [ ] Connect it and push (GitHub shows you the exact commands after creating the repo)
 - [ ] Check every project folder has a README and at least one screenshot
 - [ ] Check nothing private is in the repo (no phone number, no personal documents)

@@ -156,7 +156,7 @@
 
 ## About
 
-Made by [Your name], Ebaid Electronics. [Link to portfolio] · [Link to GitHub]
+Made by [Your name], K-Electronics. [Link to portfolio] · [Link to GitHub]
 
 [Licence line, e.g. "You may use this code in your own projects. Please don't resell this guide."]
 
