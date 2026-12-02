@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "author": "K-Electronics",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+
+    { "type": "wokwi-led", "id": "carR", "top": -80, "left": -230, "attrs": { "color": "red", "label": "Car" } },
+    { "type": "wokwi-led", "id": "carY", "top": -80, "left": -190, "attrs": { "color": "yellow" } },
+    { "type": "wokwi-led", "id": "carG", "top": -80, "left": -150, "attrs": { "color": "limegreen" } },
+    { "type": "wokwi-led", "id": "pedR", "top": 200, "left": -230, "attrs": { "color": "red", "label": "Walk" } },
+    { "type": "wokwi-led", "id": "pedG", "top": 200, "left": -190, "attrs": { "color": "limegreen" } },
+
+    { "type": "wokwi-resistor", "id": "r1", "top": 0,    "left": -130, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 0,    "left": -110, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r3", "top": 0,    "left": -90,  "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r4", "top": 160,  "left": -130, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r5", "top": 160,  "left": -110, "rotate": 90, "attrs": { "value": "220" } },
+
+    { "type": "wokwi-pushbutton", "id": "btn1", "top": 150, "left": 190, "attrs": { "color": "blue", "label": "Cross" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+
+    [ "esp:25", "r1:2", "red", [] ],
+    [ "r1:1", "carR:A", "red", [] ],
+    [ "esp:26", "r2:2", "gold", [] ],
+    [ "r2:1", "carY:A", "gold", [] ],
+    [ "esp:27", "r3:2", "green", [] ],
+    [ "r3:1", "carG:A", "green", [] ],
+
+    [ "esp:32", "r4:2", "red", [] ],
+    [ "r4:1", "pedR:A", "red", [] ],
+    [ "esp:33", "r5:2", "green", [] ],
+    [ "r5:1", "pedG:A", "green", [] ],
+
+    [ "carR:C", "esp:GND.1", "black", [] ],
+    [ "carY:C", "esp:GND.1", "black", [] ],
+    [ "carG:C", "esp:GND.1", "black", [] ],
+    [ "pedR:C", "esp:GND.1", "black", [] ],
+    [ "pedG:C", "esp:GND.1", "black", [] ],
+
+    [ "btn1:1.l", "esp:4", "violet", [] ],
+    [ "btn1:2.l", "esp:GND.2", "black", [] ]
+  ],
+  "dependencies": {}
+}
