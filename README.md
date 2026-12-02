@@ -2,6 +2,8 @@
 
 A laptop-only electronics studio. No hardware, no kits: every project runs in free software.
 
+**Portfolio:** https://k-electronics.github.io/k-electronics/portfolio/
+
 **The core idea:** build each project once, then use it four ways.
 
 ```

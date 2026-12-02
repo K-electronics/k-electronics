@@ -34,7 +34,7 @@ Tick boxes by changing `[ ]` to `[x]`. Commit to git at the end of each day. Tha
 - [ ] Read `projects/02-kicad-usb-led-board/KICAD-PLAN.md` from start to finish
 
 ### Setup
-- [ ] Make a GitHub account (choose a professional username: clients will see it)
+- [x] Make a GitHub account (choose a professional username: clients will see it)
 - [ ] Install OBS Studio and do a 30-second test recording of your screen
 
 ---
@@ -94,16 +94,16 @@ Tick boxes by changing `[ ]` to `[x]`. Commit to git at the end of each day. Tha
 **Goal by Sunday:** everything public on GitHub, portfolio live, a clear decision on the licence.
 
 ### GitHub
-- [ ] Create an empty repo on GitHub called `k-electronics` (don't tick "add a README", since you already have one)
-- [ ] Connect it and push (GitHub shows you the exact commands after creating the repo)
+- [x] Create an empty repo on GitHub called `k-electronics` (don't tick "add a README", since you already have one)
+- [x] Connect it and push (GitHub shows you the exact commands after creating the repo)
 - [ ] Check every project folder has a README and at least one screenshot
-- [ ] Check nothing private is in the repo (no phone number, no personal documents)
+- [x] Check nothing private is in the repo (no phone number, no personal documents)
 
 ### Portfolio
-- [ ] Open `portfolio/index.html` and replace `YOUR-GITHUB-USERNAME` everywhere
+- [x] Open `portfolio/index.html` and replace `YOUR-GITHUB-USERNAME` everywhere
 - [ ] Add a block for every finished project
 - [ ] Add your Wokwi project links
-- [ ] Turn on GitHub Pages (repo Settings → Pages → branch `main`, folder `/ (root)`)
+- [x] Turn on GitHub Pages (repo Settings → Pages → branch `main`, folder `/ (root)`)
 - [ ] Open the live link on your phone and check it looks right
 - [ ] Put the portfolio link in your video profile bios and on LinkedIn
 
